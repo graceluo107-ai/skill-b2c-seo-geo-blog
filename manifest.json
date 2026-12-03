@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "generated": "2026-12-03",
+  "repository": "graceluo107-ai/skill-b2c-seo-geo-blog",
+  "skills": [
+    {
+      "folder": "b2c-seo-geo-blog",
+      "name": "b2c-seo-geo-blog",
+      "description": "Create, evaluate, and optimize B2C independent-site blog articles that combine SEO and GEO for AI-search citation. Use when the user asks for B2C SEO/GEO blog strategy, keyword-to-page mapping, Reddit or Quora question mining, GEO-friendly outlines, blog drafts, FAQ/HowTo/Product schema guidance, content clusters, internal linking, TDKU/meta/excerpt, or reusable prompts for ecommerce product blogs.",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 310,
+          "sha256": "78b1010b4d6fca25fefc21b829409d7361d09a2b636ebc10617843119d96a48a"
+        },
+        {
+          "path": "references/b2c-growth-system.md",
+          "bytes": 7612,
+          "sha256": "851aacaaf38b366e33176dbb4fbc09d439400a7f22666f4419e26667600e8c2e"
+        },
+        {
+          "path": "references/distribution-backlink-checklist.md",
+          "bytes": 3202,
+          "sha256": "91b880ef5bc0e0785b59b50d238b7d3e3d8ec21aa780f04fad9f3b33a1f8b8db"
+        },
+        {
+          "path": "references/geo-output-structure.md",
+          "bytes": 10961,
+          "sha256": "c455e6c551399898656282ef95d60ca57ed2fab8dea718551b94859d8330feec"
+        },
+        {
+          "path": "references/internal-external-linking-sop.md",
+          "bytes": 6469,
+          "sha256": "90205bc35ae2f53290731a66480daad7a8804eaf99c9291f793b5beb7e3b44ef"
+        },
+        {
+          "path": "references/post-publish-loop.md",
+          "bytes": 5238,
+          "sha256": "ddbb448050b801bf30201eca1a3320ebd23152ba1f80749b9baf277c9ecc5c72"
+        },
+        {
+          "path": "references/reusable-prompt.md",
+          "bytes": 9299,
+          "sha256": "842eb8e29fa823df18fdcadd8b74637f996ab19e008713ac15e9ee0f1c4200e7"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 9158,
+          "sha256": "56595392d2120155ae4837b6f86a12dda35ceedfec0e6847959b35ff032ca4d4"
+        }
+      ],
+      "licenses": []
+    }
+  ]
+}
